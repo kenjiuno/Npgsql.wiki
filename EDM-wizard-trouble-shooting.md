@@ -26,7 +26,10 @@ Message:
 - Otherwise, exit this wizard, install a compatible provider, and rebuild your project before performing this action.
 
 Point:
+- Check if project has `Npgsql` assembly reference.
+- Check if project has `Npgsql.EntityFramework` assembly reference.
 - Check `<provider>` section at your project's `App.config` or `Web.config`.
+- Check if build your project once.
 
 How to fix? 1
 - Make sure you include `<provider>` of Npgsql.
