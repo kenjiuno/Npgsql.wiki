@@ -20,6 +20,9 @@ Case 2: The dialog says "A compatible provider not found".
 
 ![nocompat](https://cloud.githubusercontent.com/assets/5955540/6199555/577e798c-b48e-11e4-9bd8-f5d26a337f3b.png)
 
+Message:
+- Your project references the latest version of Entity Framework; however, an Entity Framework database provider compatible with this version could not be found for your data connection. If you have already installed a compatible provider, ensure you have rebuilt your project before performing this action. Otherwise, exit this wizard, install a compatible provider, and rebuild your project before performing this action.
+
 Point:
 - Check `<provider>` section in project's App.config or Web.config.
 
