@@ -14,16 +14,16 @@ The repro in this case:
 - Launch an EDM wizard.
 
 Point:
-- GAC Npgsql and my project's Npgsql version should be same.
-- If I use 2.2.3.0 installer, use 2.2.3.0 Npgsql and Npgsql.EntityFramework for my project.
-- If I use 2.2.4.3 installer, use 2.2.4.3 Npgsql and Npgsql.EntityFramework for my project.
+- You need to use same version of Npgsql: GAC's Npgsql and project's Npgsql.
+- If you use `2.2.3.0` installer, use `2.2.3.0` Npgsql and Npgsql.EntityFramework for your project.
+- If you use `2.2.4.3` installer, use `2.2.4.3` Npgsql and Npgsql.EntityFramework for your project.
 
 How to fix? 1
 - Install 2.2.4.3 GAC installer.
 
 How to fix? 2
 - Remove 2.2.4.3 Npgsql and Npgsql.EntityFramework assembly references.
-- And then, add 2.2.3.0 Npgsql and Npgsql.EntityFramework assembly references to my project.
+- And then, add 2.2.3.0 Npgsql and Npgsql.EntityFramework assembly references to your project.
 
 Technical report:
 
@@ -53,7 +53,7 @@ The repro in this case:
 - Launch an EDM wizard.
 
 Point:
-- Check `<provider>` section in my App.config
+- Check `<provider>` section in project's App.config or Web.config.
 
 How to fix? 1
 - Remove version spec like `<provider invariantName="Npgsql" type="Npgsql.NpgsqlServices, Npgsql.EntityFramework" />`
