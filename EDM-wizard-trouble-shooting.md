@@ -24,6 +24,7 @@ Message:
 - Your project references the latest version of Entity Framework; however, an Entity Framework database provider compatible with this version could not be found for your data connection.
 - If you have already installed a compatible provider, ensure you have rebuilt your project before performing this action.
 - Otherwise, exit this wizard, install a compatible provider, and rebuild your project before performing this action.
+- [Learn more about this](http://go.microsoft.com/fwlink/?LinkId=260882)
 
 Point:
 - Make sure your project has `Npgsql` assembly reference.
