@@ -6,8 +6,10 @@ Case 1: The wizard disappears, when we click [Next]
 
 Point:
 - You need to use same version of Npgsql: GAC's Npgsql and project's Npgsql.
-- If you use `2.2.3.0` installer, use `2.2.3.0` Npgsql and Npgsql.EntityFramework in your project.
-- If you use `2.2.4.3` installer, use `2.2.4.3` Npgsql and Npgsql.EntityFramework in your project.
+
+How to fix?
+- If you use `2.2.3.0` installer (Setup_Npgsql-2.2.3.0-r2-net45.exe), use `2.2.3.0` Npgsql and Npgsql.EntityFramework in your project.
+- If you use `2.2.4.3` installer (Setup_Npgsql-2.2.4.3-net45.exe), use `2.2.4.3` Npgsql and Npgsql.EntityFramework in your project.
 
 ---
 
