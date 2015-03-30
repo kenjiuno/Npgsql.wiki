@@ -33,7 +33,7 @@ Point:
 - Check if you have built your project once.
 
 How to fix? 1
-- Make sure you include `<provider>` of Npgsql.
+- Make sure you have included `<provider>` of Npgsql.
 - For example: `<provider invariantName="Npgsql" type="Npgsql.NpgsqlServices, Npgsql.EntityFramework" />`
 
 Sample App.config:
