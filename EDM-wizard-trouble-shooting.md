@@ -61,6 +61,20 @@ How to fix? 3
 
 ---
 
+Case 3: 
+
+![onlyefv5](https://cloud.githubusercontent.com/assets/5955540/6897004/8e6190a0-d72b-11e4-9977-61f105294c69.png)
+
+Message:
+- An Entity Framework database provider compatible with the latest version of Entity Framework could not be found for your data connecton.
+- If you have already installed a compatible provider, ensure you have rebuilt your project before prompting this action.
+- Otherwise, exit this wizard, install a compatible provider, and rebuild your project before performing this action.
+
+Point:
+- Make sure you have installed `EntityFramework` (6.0.0.0) in your project.
+
+---
+
 References:
 - https://github.com/npgsql/npgsql/issues/445#issuecomment-74373222
 - https://github.com/npgsql/npgsql/issues/479
