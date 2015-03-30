@@ -65,7 +65,7 @@ How to fix? 3
 
 ---
 
-Case 3: 
+Case 3: Only Entity Framework 5.0 selection
 
 ![onlyefv5](https://cloud.githubusercontent.com/assets/5955540/6897004/8e6190a0-d72b-11e4-9977-61f105294c69.png)
 
