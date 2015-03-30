@@ -67,7 +67,7 @@ Case 3:
 
 Message:
 - An Entity Framework database provider compatible with the latest version of Entity Framework could not be found for your data connecton.
-- If you have already installed a compatible provider, ensure you have rebuilt your project before prompting this action.
+- If you have already installed a compatible provider, ensure you have rebuilt your project before performing this action.
 - Otherwise, exit this wizard, install a compatible provider, and rebuild your project before performing this action.
 
 Point:
