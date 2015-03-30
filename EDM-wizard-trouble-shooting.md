@@ -6,8 +6,8 @@ Case 1: The dialog disappears, when we click [Next]
 
 Point:
 - You need to use same version of Npgsql: GAC's Npgsql and project's Npgsql.
-- If you use `2.2.3.0` installer, use `2.2.3.0` Npgsql and Npgsql.EntityFramework for your project.
-- If you use `2.2.4.3` installer, use `2.2.4.3` Npgsql and Npgsql.EntityFramework for your project.
+- If you use `2.2.3.0` installer, use `2.2.3.0` Npgsql and Npgsql.EntityFramework in your project.
+- If you use `2.2.4.3` installer, use `2.2.4.3` Npgsql and Npgsql.EntityFramework in your project.
 
 ---
 
