@@ -26,7 +26,7 @@ Message:
 - Otherwise, exit this wizard, install a compatible provider, and rebuild your project before performing this action.
 
 Point:
-- Check `<provider>` section in project's App.config or Web.config.
+- Check `<provider>` section at your project's `App.config` or `Web.config`.
 
 How to fix? 1
 - Remove version indication from `type` attribute.
