@@ -2,7 +2,7 @@ Check the trouble shooting cases, if you have problems on using Entity Data Mode
 
 ---
 
-Case 1: The dialog disappears, when we click [Next]
+Case 1: The wizard disappears, when we click [Next]
 
 Point:
 - You need to use same version of Npgsql: GAC's Npgsql and project's Npgsql.
