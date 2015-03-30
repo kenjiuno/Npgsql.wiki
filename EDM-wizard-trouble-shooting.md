@@ -74,7 +74,8 @@ Message:
 - Otherwise, exit this wizard, install a compatible provider, and rebuild your project before performing this action.
 
 Point:
-- Make sure you have installed `EntityFramework` (ver 6) assembly in your project. Use NuGet package manager.
+- Make sure you have installed `EntityFramework` (ver 6) assembly in your project.
+- Use NuGet package manager for installation.
 
 ---
 
