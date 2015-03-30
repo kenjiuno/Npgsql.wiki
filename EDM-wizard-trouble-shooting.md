@@ -2,7 +2,7 @@ Check the trouble shooting cases, if you have problems on using Entity Data Mode
 
 ---
 
-Case 1: The wizard disappears, when we click [Next] at Choo
+Case 1: The wizard disappears, when we click [Next] at Choose Your Data Connection.
 
 Point:
 - You need to use same version of Npgsql: GAC's Npgsql and project's Npgsql.
