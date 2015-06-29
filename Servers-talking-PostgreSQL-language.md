@@ -3,4 +3,4 @@
 |Ver?|Native|8.0.3|?|
 |LC_MONETARY|≧ 8.1|No|?|
 |INSERT RETURNING|≧ 8.2|No|?|
-
+|::TEXT cast|?|No|?|
