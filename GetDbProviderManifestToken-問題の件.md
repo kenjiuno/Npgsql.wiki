@@ -23,3 +23,5 @@ StoreSchemaMappingVersion3(3,4) : エラー 3027: 次の EntitySet/AssociationSe
 型 'System.Data.Entity.Core.MappingException' の初回例外が EntityFramework.dll で発生しました
 型 'System.Data.Entity.Core.EntityCommandCompilationException' の初回例外が EntityFramework.dll で発生しました
 ```
+
+https://msdn.microsoft.com/en-us/data/jj650889
