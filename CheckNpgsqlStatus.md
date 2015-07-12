@@ -4,5 +4,9 @@ It can compare 2 Npgsql.dll files:
 - GAC
 - Your project
 
+CheckNpgsqlStatus will help you to run the following wizards without assembly's conflict problem.
+- EDM (Entity Data Model) wizard
+- DataSet designer with DDEX support (db table, db query)
+
 Screenshot:
 https://github.com/kenjiuno/Npgsql/wiki/images/CheckNpgsqlStatus.png
