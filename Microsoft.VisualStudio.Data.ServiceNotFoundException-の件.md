@@ -4,7 +4,9 @@ Microsoft.VisualStudio.Data.AdoDotNet
 ↓
 Microsoft.VisualStudio.Data.Framework.AdoDotNet
 ```
- 	Microsoft.VisualStudio.Data.Host.dll!Microsoft.VisualStudio.Data.Host.GetService<Microsoft.VisualStudio.Data.Core.IVsDataProviderObjectFactory>(System.Guid serviceGuid, string errorMessage)	不明
+ 	
+```
+Microsoft.VisualStudio.Data.Host.dll!Microsoft.VisualStudio.Data.Host.GetService<Microsoft.VisualStudio.Data.Core.IVsDataProviderObjectFactory>(System.Guid serviceGuid, string errorMessage)	不明
 >	Microsoft.VisualStudio.Data.Host.dll!Microsoft.VisualStudio.Data.Host.GetService<Microsoft.VisualStudio.Data.Core.IVsDataProviderObjectFactory>(System.Guid serviceGuid)	不明
  	Microsoft.VisualStudio.Data.Package.dll!Microsoft.VisualStudio.Data.Package.DataProvider.ProviderObjectFactory.get()	不明
  	Microsoft.VisualStudio.Data.Package.dll!Microsoft.VisualStudio.Data.Package.DataProvider.GetAssembly(System.Guid source, string assemblyString)	不明
@@ -56,3 +58,4 @@ Microsoft.VisualStudio.Data.Framework.AdoDotNet
  	WindowsBase.dll!System.Windows.Threading.ExceptionWrapper.TryCatchWhen(object source, System.Delegate callback, object args, int numArgs, System.Delegate catchHandler)	不明
  	WindowsBase.dll!System.Windows.Threading.Dispatcher.LegacyInvokeImpl(System.Windows.Threading.DispatcherPriority priority, System.TimeSpan timeout, System.Delegate method, object args, int numArgs)	不明
  	WindowsBase.dll!MS.Win32.HwndSubclass.SubclassWndProc(System.IntPtr hwnd, int msg, System.IntPtr wParam, System.IntPtr lParam)	不明
+```
