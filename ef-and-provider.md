@@ -10,7 +10,7 @@
 ```
 <entityFramework>
  <providers>
-  <provider invariantName="Npgsql" type="Npgsql.NpgsqlServices, Npgsql.EntityFramework" />
+  <provider invariantName="Npgsql" type="Npgsql.NpgsqlServices, EntityFramework6.Npgsql" />
  </providers>
 </entityFramework>
 ```
