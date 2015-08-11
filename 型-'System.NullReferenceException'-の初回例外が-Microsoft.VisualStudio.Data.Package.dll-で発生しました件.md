@@ -1,8 +1,8 @@
 ```
 結論
-Microsoft.VisualStudio.Data
+using Microsoft.VisualStudio.Data
 ↓
-Microsoft.VisualStudio.Data.Framework
+using Microsoft.VisualStudio.Data.Framework
 ```
 
 ```
