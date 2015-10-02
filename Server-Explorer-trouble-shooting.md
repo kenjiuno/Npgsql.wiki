@@ -1,4 +1,5 @@
-`Unable to add data connection, Keyword not supported: compatible. Parameter name: keyword.`
+Issue/message:
+- `Unable to add data connection, Keyword not supported: compatible. Parameter name: keyword.`
 
-Please remove `compatible=xxx;` part from your `Data Source` property.
-
+Workaround:
+- Please remove `compatible=xxx;` part from your `Data Source` property.
