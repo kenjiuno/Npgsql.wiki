@@ -7,3 +7,7 @@ On `hotfix/3.0.5`
 ```
 
 remove `project.lock.json`
+
+```
+H:\Dev\Npgsql>del project.lock.json /s
+```
