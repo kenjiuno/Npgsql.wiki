@@ -14,3 +14,5 @@ With the `develop` branch everything uses the new DNX/project.json system. Some 
 * Open `Npgsql-dnx.sln` with VS2015 and everything should work
 
 *Note:* Using `build.cmd` needs PowerShell 3.0 or later. PowerShell version can be checked with `Get-Host | Select-Object Version`
+
+*Note:* Building Windows XP application still requires Npgsql 2.2 because latest supported .NET Framework is `4.0`
